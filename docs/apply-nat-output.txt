@@ -1,0 +1,32 @@
+module.vpc.aws_eip.nat[0]: Creating...
+module.vpc.aws_eip.nat[0]: Creation complete after 2s [id=eipalloc-0201466b933b2b96f]
+module.vpc.aws_nat_gateway.this[0]: Creating...
+module.vpc.aws_nat_gateway.this[0]: Still creating... [10s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [20s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [30s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [40s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [50s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [1m0s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [1m10s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [1m20s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [1m30s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Still creating... [1m40s elapsed]
+module.vpc.aws_nat_gateway.this[0]: Creation complete after 1m43s [id=nat-027d7fd170a7c3119]
+module.vpc.aws_route.private_nat[0]: Creating...
+module.vpc.aws_route.private_nat[1]: Creating...
+module.vpc.aws_route.private_nat[1]: Creation complete after 1s [id=r-rtb-0740a7cd48a444c9e1080289494]
+module.vpc.aws_route.private_nat[0]: Creation complete after 1s [id=r-rtb-02902c01b7ec1df511080289494]
+
+Apply complete! Resources: 4 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+private_subnet_ids = [
+  "subnet-00920a477a2ec0951",
+  "subnet-0374614d25a483044",
+]
+public_subnet_ids = [
+  "subnet-06f37222890cab9d3",
+  "subnet-0310fd671ed40bdbf",
+]
+vpc_id = "vpc-04690b5e695db986b"

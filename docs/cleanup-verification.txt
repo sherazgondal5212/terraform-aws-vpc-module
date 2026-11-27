@@ -1,0 +1,10 @@
+=== NAT GATEWAYS (sirf deleted dikhna chahiye) ===
+--------------------------------------
+|         DescribeNatGateways        |
++------------------------+-----------+
+|  nat-027d7fd170a7c3119 |  deleted  |
++------------------------+-----------+
+=== ELASTIC IPs (khali hona chahiye) ===
+=== VPC (error aana chahiye: not found) ===
+
+aws: [ERROR]: An error occurred (InvalidVpcID.NotFound) when calling the DescribeVpcs operation: The vpc ID 'vpc-04690b5e695db986b' does not exist
